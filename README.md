@@ -42,11 +42,11 @@
 **Latest Articles:**
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/php/mastering-php-85s-readonly-constructor-promotion-for-immutable-dtos">Mastering PHP 8.5&#39;s Readonly Constructor Promotion for Immutable DTOs</a> <sub>— Nov 27, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/secops/automating-security-policy-enforcement-with-open-policy-agent-opa-in-microservices">Automating Security Policy Enforcement with Open Policy Agent &lpar;OPA&rpar; in Microservices</a> <sub>— Nov 29, 2026</sub></li>
+<li><a href="https://siberfx.com/article/php/mastering-php-85s-readonly-constructor-promotion-for-immutable-dtos">Mastering PHP 8.5&#39;s Readonly Constructor Promotion for Immutable DTOs</a> <sub>— Nov 27, 2026</sub></li>
 <li><a href="https://siberfx.com/article/kubernetes/automating-kubernetes-secret-management-with-hashicorp-vault-and-kubernetes-secrets-store-csi-driver">Automating Kubernetes Secret Management with HashiCorp Vault and Kubernetes Secrets Store CSI Driver</a> <sub>— Nov 27, 2026</sub></li>
 <li><a href="https://siberfx.com/article/laravel/leveraging-kafka-streams-for-real-time-data-processing-in-laravel-microservices">Leveraging Kafka Streams for Real-Time Data Processing in Laravel Microservices</a> <sub>— Nov 26, 2026</sub></li>
 <li><a href="https://siberfx.com/article/react/mastering-usedeferredvalue-for-incremental-rendering-of-large-data-sets">Mastering useDeferredValue for Incremental Rendering of Large Data Sets</a> <sub>— Nov 26, 2026</sub></li>
-<li><a href="https://siberfx.com/article/php/leveraging-php-85s-readonly-property-promotion-for-immutable-dtos">Leveraging PHP 8.5&#39;s Readonly Property Promotion for Immutable DTOs</a> <sub>— Nov 26, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
