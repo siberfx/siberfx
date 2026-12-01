@@ -42,11 +42,11 @@
 **Latest Articles:**
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/react/mastering-usesyncexternalstore-for-real-time-data-synchronization-in-react-apps">Mastering useSyncExternalStore for Real-Time Data Synchronization in React Apps</a> <sub>— Nov 29, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/linux/automating-ssh-key-rotation-with-openssh-and-systemd-timers-2">Automating SSH Key Rotation with OpenSSH and Systemd Timers</a> <sub>— Nov 30, 2026</sub></li>
+<li><a href="https://siberfx.com/article/react/mastering-usesyncexternalstore-for-real-time-data-synchronization-in-react-apps">Mastering useSyncExternalStore for Real-Time Data Synchronization in React Apps</a> <sub>— Nov 29, 2026</sub></li>
 <li><a href="https://siberfx.com/article/ai/fine-tuning-deepseeks-llama-3-based-model-for-real-time-voice-assistant-on-raspberry-pi-4">Fine-Tuning DeepSeek’s Llama-3-Based Model for Real-Time Voice Assistant on Raspberry Pi 4</a> <sub>— Nov 29, 2026</sub></li>
 <li><a href="https://siberfx.com/article/secops/automating-security-policy-enforcement-with-open-policy-agent-opa-in-microservices">Automating Security Policy Enforcement with Open Policy Agent &lpar;OPA&rpar; in Microservices</a> <sub>— Nov 29, 2026</sub></li>
 <li><a href="https://siberfx.com/article/php/mastering-php-85s-readonly-constructor-promotion-for-immutable-dtos">Mastering PHP 8.5&#39;s Readonly Constructor Promotion for Immutable DTOs</a> <sub>— Nov 27, 2026</sub></li>
-<li><a href="https://siberfx.com/article/kubernetes/automating-kubernetes-secret-management-with-hashicorp-vault-and-kubernetes-secrets-store-csi-driver">Automating Kubernetes Secret Management with HashiCorp Vault and Kubernetes Secrets Store CSI Driver</a> <sub>— Nov 27, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
