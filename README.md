@@ -42,11 +42,11 @@
 **Latest Articles:**
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/kubernetes/zerodowntime-scaling-of-statefulsets-with-pod-disruption-budgets">Zero‑Downtime Scaling of StatefulSets with Pod Disruption Budgets</a> <sub>— Dec 4, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/secops/real-time-threat-hunting-with-opentelemetry-a-practical-guide">Real-Time Threat Hunting with OpenTelemetry: A Practical Guide</a> <sub>— Dec 5, 2026</sub></li>
+<li><a href="https://siberfx.com/article/php/first-class-callables-in-php-85-building-event-driven-microservices">First-Class Callables in PHP 8.5: Building Event-Driven Microservices</a> <sub>— Dec 4, 2026</sub></li>
+<li><a href="https://siberfx.com/article/kubernetes/zerodowntime-scaling-of-statefulsets-with-pod-disruption-budgets">Zero‑Downtime Scaling of StatefulSets with Pod Disruption Budgets</a> <sub>— Dec 4, 2026</sub></li>
 <li><a href="https://siberfx.com/article/react/shared-theme-context-across-microfrontends-with-usesyncexternalstore">Shared Theme Context Across Micro‑Frontends with useSyncExternalStore</a> <sub>— Dec 3, 2026</sub></li>
 <li><a href="https://siberfx.com/article/react/optimizing-form-validation-with-usetransition-a-practical-guide">Optimizing Form Validation with useTransition: A Practical Guide</a> <sub>— Dec 2, 2026</sub></li>
-<li><a href="https://siberfx.com/article/secops/finegrained-api-gateway-authorization-with-open-policy-agent-in-kubernetes">Fine‑Grained API Gateway Authorization with Open Policy Agent in Kubernetes</a> <sub>— Dec 2, 2026</sub></li>
-<li><a href="https://siberfx.com/article/linux/automating-ssh-key-rotation-with-openssh-and-systemd-timers-2">Automating SSH Key Rotation with OpenSSH and Systemd Timers</a> <sub>— Nov 30, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
