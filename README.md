@@ -42,11 +42,11 @@
 **Latest Articles:**
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/secops/real-time-threat-hunting-with-opentelemetry-a-practical-guide">Real-Time Threat Hunting with OpenTelemetry: A Practical Guide</a> <sub>— Dec 5, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/react/debugging-stale-closures-in-react-useeffect-with-useref-a-practical-pattern">Debugging Stale Closures in React useEffect with useRef: A Practical Pattern</a> <sub>— Dec 6, 2026</sub></li>
+<li><a href="https://siberfx.com/article/secops/real-time-threat-hunting-with-opentelemetry-a-practical-guide">Real-Time Threat Hunting with OpenTelemetry: A Practical Guide</a> <sub>— Dec 5, 2026</sub></li>
 <li><a href="https://siberfx.com/article/php/first-class-callables-in-php-85-building-event-driven-microservices">First-Class Callables in PHP 8.5: Building Event-Driven Microservices</a> <sub>— Dec 4, 2026</sub></li>
 <li><a href="https://siberfx.com/article/kubernetes/zerodowntime-scaling-of-statefulsets-with-pod-disruption-budgets">Zero‑Downtime Scaling of StatefulSets with Pod Disruption Budgets</a> <sub>— Dec 4, 2026</sub></li>
 <li><a href="https://siberfx.com/article/react/shared-theme-context-across-microfrontends-with-usesyncexternalstore">Shared Theme Context Across Micro‑Frontends with useSyncExternalStore</a> <sub>— Dec 3, 2026</sub></li>
-<li><a href="https://siberfx.com/article/react/optimizing-form-validation-with-usetransition-a-practical-guide">Optimizing Form Validation with useTransition: A Practical Guide</a> <sub>— Dec 2, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
