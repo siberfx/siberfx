@@ -42,11 +42,11 @@
 **Latest Articles:**
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/linux/finegrained-ssh-access-control-with-pam-and-systemd-service-templates">Fine‑Grained SSH Access Control with PAM and systemd Service Templates</a> <sub>— Dec 8, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/secops/harnessing-ebpf-for-realtime-security-monitoring-in-kubernetes">Harnessing eBPF for Real‑Time Security Monitoring in Kubernetes</a> <sub>— Dec 8, 2026</sub></li>
+<li><a href="https://siberfx.com/article/secops/seamlessly-integrating-runtime-application-selfprotection-rasp-into-cicd-pipelines">Seamlessly Integrating Runtime Application Self‑Protection &lpar;RASP&rpar; into CI/CD Pipelines</a> <sub>— Dec 8, 2026</sub></li>
+<li><a href="https://siberfx.com/article/linux/finegrained-ssh-access-control-with-pam-and-systemd-service-templates">Fine‑Grained SSH Access Control with PAM and systemd Service Templates</a> <sub>— Dec 8, 2026</sub></li>
 <li><a href="https://siberfx.com/article/ai/structured-output-from-llms-without-a-framework-a-practical-guide-to-pydantic-groq-and-deepseek">Structured Output from LLMs Without a Framework: A Practical Guide to Pydantic + Groq and DeepSeek</a> <sub>— Dec 6, 2026</sub></li>
 <li><a href="https://siberfx.com/article/react/debugging-stale-closures-in-react-useeffect-with-useref-a-practical-pattern">Debugging Stale Closures in React useEffect with useRef: A Practical Pattern</a> <sub>— Dec 6, 2026</sub></li>
-<li><a href="https://siberfx.com/article/secops/real-time-threat-hunting-with-opentelemetry-a-practical-guide">Real-Time Threat Hunting with OpenTelemetry: A Practical Guide</a> <sub>— Dec 5, 2026</sub></li>
-<li><a href="https://siberfx.com/article/php/first-class-callables-in-php-85-building-event-driven-microservices">First-Class Callables in PHP 8.5: Building Event-Driven Microservices</a> <sub>— Dec 4, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
