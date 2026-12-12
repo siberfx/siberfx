@@ -42,11 +42,11 @@
 **Latest Articles:**
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/php/php-85s-arrayable-attribute-eliminating-boilerplate-in-collection-serialization">PHP 8.5&#39;s #[\Arrayable] Attribute: Eliminating Boilerplate in Collection Serialization</a> <sub>— Dec 12, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/laravel/eloquents-hidden-n1-trap-how-lazy-loading-silently-kills-your-api-at-scale">Eloquent&#39;s Hidden N+1 Trap: How Lazy Loading Silently Kills Your API at Scale</a> <sub>— Dec 12, 2026</sub></li>
+<li><a href="https://siberfx.com/article/linux/hardening-journald-centralizing-and-protecting-logs-with-systemd-journald">Hardening journald: Centralizing and Protecting Logs with systemd-journald</a> <sub>— Dec 12, 2026</sub></li>
+<li><a href="https://siberfx.com/article/react/building-a-batched-state-engine-for-react-forms-with-usesyncexternalstore">Building a Batched State Engine for React Forms with useSyncExternalStore</a> <sub>— Dec 12, 2026</sub></li>
+<li><a href="https://siberfx.com/article/php/php-85s-arrayable-attribute-eliminating-boilerplate-in-collection-serialization">PHP 8.5&#39;s #[\Arrayable] Attribute: Eliminating Boilerplate in Collection Serialization</a> <sub>— Dec 12, 2026</sub></li>
 <li><a href="https://siberfx.com/article/secops/ebpf-and-falco-building-a-minimal-runtime-detection-pipeline-for-your-cluster">eBPF and Falco: Building a Minimal Runtime Detection Pipeline for Your Cluster</a> <sub>— Dec 11, 2026</sub></li>
-<li><a href="https://siberfx.com/article/kubernetes/kubernetes-resource-quotas-and-limit-ranges-a-practical-guide-to-preventing-noisy-neighbors">Kubernetes Resource Quotas and Limit Ranges: A Practical Guide to Preventing Noisy Neighbors</a> <sub>— Dec 11, 2026</sub></li>
-<li><a href="https://siberfx.com/article/react/handling-async-sideeffects-in-react-with-a-custom-useasynceffect-hook">Handling Async Side‑Effects in React with a Custom useAsyncEffect Hook</a> <sub>— Dec 9, 2026</sub></li>
-<li><a href="https://siberfx.com/article/secops/ebpf-powered-container-network-policy-enforcement-with-cilium-a-hands-on-guide">eBPF-Powered Container Network Policy Enforcement with Cilium: A Hands-On Guide</a> <sub>— Dec 8, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
