@@ -42,11 +42,11 @@
 **Latest Articles:**
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/ai/building-a-multi-model-fallback-chain-with-groq-and-deepseek-a-practical-python-implementation">Building a Multi-Model Fallback Chain with Groq and DeepSeek: A Practical Python Implementation</a> <sub>— Dec 13, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/secops/ebpf-for-supply-chain-security-detecting-malicious-container-image-pulls-at-kernel-level">eBPF for Supply Chain Security: Detecting Malicious Container Image Pulls at Kernel Level</a> <sub>— Dec 14, 2026</sub></li>
+<li><a href="https://siberfx.com/article/ai/building-a-multi-model-fallback-chain-with-groq-and-deepseek-a-practical-python-implementation">Building a Multi-Model Fallback Chain with Groq and DeepSeek: A Practical Python Implementation</a> <sub>— Dec 13, 2026</sub></li>
 <li><a href="https://siberfx.com/article/laravel/eloquents-hidden-n1-trap-how-lazy-loading-silently-kills-your-api-at-scale">Eloquent&#39;s Hidden N+1 Trap: How Lazy Loading Silently Kills Your API at Scale</a> <sub>— Dec 12, 2026</sub></li>
 <li><a href="https://siberfx.com/article/linux/hardening-journald-centralizing-and-protecting-logs-with-systemd-journald">Hardening journald: Centralizing and Protecting Logs with systemd-journald</a> <sub>— Dec 12, 2026</sub></li>
 <li><a href="https://siberfx.com/article/react/building-a-batched-state-engine-for-react-forms-with-usesyncexternalstore">Building a Batched State Engine for React Forms with useSyncExternalStore</a> <sub>— Dec 12, 2026</sub></li>
-<li><a href="https://siberfx.com/article/php/php-85s-arrayable-attribute-eliminating-boilerplate-in-collection-serialization">PHP 8.5&#39;s #[\Arrayable] Attribute: Eliminating Boilerplate in Collection Serialization</a> <sub>— Dec 12, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
