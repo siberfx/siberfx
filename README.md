@@ -42,11 +42,11 @@
 **Latest Articles:**
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/react/batching-state-updates-with-react-18s-automatic-batching-what-changes-and-when">Batching State Updates with React 18&#39;s Automatic Batching: What Changes and When</a> <sub>— Dec 15, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/secops/ebpf-and-tetragon-detecting-privilege-escalation-attempts-before-they-succeed">eBPF and Tetragon: Detecting Privilege Escalation Attempts Before They Succeed</a> <sub>— Dec 18, 2026</sub></li>
+<li><a href="https://siberfx.com/article/kubernetes/kubernetes-job-retries-with-backofflimit-a-practical-guide-to-resilient-batch-workloads">Kubernetes Job Retries with backoffLimit: A Practical Guide to Resilient Batch Workloads</a> <sub>— Dec 18, 2026</sub></li>
+<li><a href="https://siberfx.com/article/react/batching-state-updates-with-react-18s-automatic-batching-what-changes-and-when">Batching State Updates with React 18&#39;s Automatic Batching: What Changes and When</a> <sub>— Dec 15, 2026</sub></li>
 <li><a href="https://siberfx.com/article/linux/systemd-socket-activation-for-python-microservices-zero-downtime-scaling-without-a-reverse-proxy">Systemd Socket Activation for Python Microservices: Zero-Downtime Scaling Without a Reverse Proxy</a> <sub>— Dec 15, 2026</sub></li>
 <li><a href="https://siberfx.com/article/secops/ebpf-for-secret-detection-catching-hardcoded-credentials-before-they-reach-production">eBPF for Secret Detection: Catching Hardcoded Credentials Before They Reach Production</a> <sub>— Dec 15, 2026</sub></li>
-<li><a href="https://siberfx.com/article/secops/ebpf-for-supply-chain-security-detecting-malicious-container-image-pulls-at-kernel-level">eBPF for Supply Chain Security: Detecting Malicious Container Image Pulls at Kernel Level</a> <sub>— Dec 14, 2026</sub></li>
-<li><a href="https://siberfx.com/article/ai/building-a-multi-model-fallback-chain-with-groq-and-deepseek-a-practical-python-implementation">Building a Multi-Model Fallback Chain with Groq and DeepSeek: A Practical Python Implementation</a> <sub>— Dec 13, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
