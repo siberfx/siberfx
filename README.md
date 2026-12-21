@@ -42,11 +42,11 @@
 **Latest Articles:**
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/php/optimizing-php-85-collection-serialization-with-arrayable-and-typesafe-builders">Optimizing PHP 8.5 Collection Serialization with #[Arrayable] and Type‑Safe Builders</a> <sub>— Dec 19, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/secops/kernel-level-secrets-detecting-hardcoded-credentials-with-ebpf-in-kubernetes">Kernel-Level Secrets: Detecting Hardcoded Credentials with eBPF in Kubernetes</a> <sub>— Dec 21, 2026</sub></li>
+<li><a href="https://siberfx.com/article/ai/bypassing-groqs-rate-limits-a-python-strategy-for-high-volume-api-calls">Bypassing Groq&#39;s Rate Limits: A Python Strategy for High-Volume API Calls</a> <sub>— Dec 20, 2026</sub></li>
+<li><a href="https://siberfx.com/article/php/optimizing-php-85-collection-serialization-with-arrayable-and-typesafe-builders">Optimizing PHP 8.5 Collection Serialization with #[Arrayable] and Type‑Safe Builders</a> <sub>— Dec 19, 2026</sub></li>
 <li><a href="https://siberfx.com/article/linux/building-a-zero-trust-wireguard-mesh-across-cloud-providers-with-systemd-networkd">Building a Zero-Trust WireGuard Mesh Across Cloud Providers with systemd-networkd</a> <sub>— Dec 18, 2026</sub></li>
 <li><a href="https://siberfx.com/article/react/implementing-useoptimistic-correctly-what-react-19-gives-you-and-where-it-falls-short">Implementing useOptimistic Correctly: What React 19 Gives You and Where It Falls Short</a> <sub>— Dec 18, 2026</sub></li>
-<li><a href="https://siberfx.com/article/secops/ebpf-and-tetragon-detecting-privilege-escalation-attempts-before-they-succeed">eBPF and Tetragon: Detecting Privilege Escalation Attempts Before They Succeed</a> <sub>— Dec 18, 2026</sub></li>
-<li><a href="https://siberfx.com/article/kubernetes/kubernetes-job-retries-with-backofflimit-a-practical-guide-to-resilient-batch-workloads">Kubernetes Job Retries with backoffLimit: A Practical Guide to Resilient Batch Workloads</a> <sub>— Dec 18, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
