@@ -42,11 +42,11 @@
 **Latest Articles:**
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/react/preventing-react-re-render-loops-a-deep-dive-into-dependency-arrays-and-object-equality">Preventing React Re-Render Loops: A Deep Dive into Dependency Arrays and Object Equality</a> <sub>— Dec 21, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/secops/hardening-the-kernel-implementing-selinux-mandatory-access-control-in-kubernetes-pods">Hardening the Kernel: Implementing SELinux Mandatory Access Control in Kubernetes Pods</a> <sub>— Dec 24, 2026</sub></li>
+<li><a href="https://siberfx.com/article/react/preventing-react-re-render-loops-a-deep-dive-into-dependency-arrays-and-object-equality">Preventing React Re-Render Loops: A Deep Dive into Dependency Arrays and Object Equality</a> <sub>— Dec 21, 2026</sub></li>
 <li><a href="https://siberfx.com/article/secops/kernel-level-secrets-detecting-hardcoded-credentials-with-ebpf-in-kubernetes">Kernel-Level Secrets: Detecting Hardcoded Credentials with eBPF in Kubernetes</a> <sub>— Dec 21, 2026</sub></li>
 <li><a href="https://siberfx.com/article/ai/bypassing-groqs-rate-limits-a-python-strategy-for-high-volume-api-calls">Bypassing Groq&#39;s Rate Limits: A Python Strategy for High-Volume API Calls</a> <sub>— Dec 20, 2026</sub></li>
 <li><a href="https://siberfx.com/article/php/optimizing-php-85-collection-serialization-with-arrayable-and-typesafe-builders">Optimizing PHP 8.5 Collection Serialization with #[Arrayable] and Type‑Safe Builders</a> <sub>— Dec 19, 2026</sub></li>
-<li><a href="https://siberfx.com/article/linux/building-a-zero-trust-wireguard-mesh-across-cloud-providers-with-systemd-networkd">Building a Zero-Trust WireGuard Mesh Across Cloud Providers with systemd-networkd</a> <sub>— Dec 18, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
