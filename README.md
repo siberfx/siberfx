@@ -42,11 +42,11 @@
 **Latest Articles:**
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/linux/hardening-linux-servers-a-practical-guide-to-selinux-contexts-and-filesystem-permissions">Hardening Linux Servers: A Practical Guide to SELinux Contexts and Filesystem Permissions</a> <sub>— Dec 25, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/php/php-85s-match-expression-building-robust-state-machines-with-pattern-matching">PHP 8.5&#39;s Match Expression: Building Robust State Machines with Pattern Matching</a> <sub>— Dec 26, 2026</sub></li>
+<li><a href="https://siberfx.com/article/linux/hardening-linux-servers-a-practical-guide-to-selinux-contexts-and-filesystem-permissions">Hardening Linux Servers: A Practical Guide to SELinux Contexts and Filesystem Permissions</a> <sub>— Dec 25, 2026</sub></li>
 <li><a href="https://siberfx.com/article/kubernetes/rolling-updates-for-statefulsets-leveraging-pod-disruption-budgets-and-readiness-gates">Rolling Updates for StatefulSets: Leveraging Pod Disruption Budgets and Readiness Gates</a> <sub>— Dec 25, 2026</sub></li>
 <li><a href="https://siberfx.com/article/react/building-a-resilient-react-app-with-context-caching-and-memoization">Building a Resilient React App with Context Caching and Memoization</a> <sub>— Dec 24, 2026</sub></li>
 <li><a href="https://siberfx.com/article/secops/hardening-the-kernel-implementing-selinux-mandatory-access-control-in-kubernetes-pods">Hardening the Kernel: Implementing SELinux Mandatory Access Control in Kubernetes Pods</a> <sub>— Dec 24, 2026</sub></li>
-<li><a href="https://siberfx.com/article/react/preventing-react-re-render-loops-a-deep-dive-into-dependency-arrays-and-object-equality">Preventing React Re-Render Loops: A Deep Dive into Dependency Arrays and Object Equality</a> <sub>— Dec 21, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
