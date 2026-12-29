@@ -42,11 +42,11 @@
 **Latest Articles:**
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/linux/mastering-systemd-analyze-diagnosing-boot-failures-and-service-dependencies">Mastering systemd-analyze: Diagnosing Boot Failures and Service Dependencies</a> <sub>— Dec 29, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/ai-tricks/beyond-the-prompt-building-a-context-aware-bash-wrapper-for-cursor-ai">Beyond the Prompt: Building a Context-Aware Bash Wrapper for Cursor AI</a> <sub>— Dec 29, 2026</sub></li>
+<li><a href="https://siberfx.com/article/ai-tricks/mastering-cursor-ai-automating-bash-scripts-with-context-aware-code-generation">Mastering Cursor AI: Automating Bash Scripts with Context-Aware Code Generation</a> <sub>— Dec 29, 2026</sub></li>
+<li><a href="https://siberfx.com/article/linux/mastering-systemd-analyze-diagnosing-boot-failures-and-service-dependencies">Mastering systemd-analyze: Diagnosing Boot Failures and Service Dependencies</a> <sub>— Dec 29, 2026</sub></li>
 <li><a href="https://siberfx.com/article/secops/kernel-level-secrets-detecting-hardcoded-credentials-with-ebpf-in-kubernetes-3">Kernel-Level Secrets: Detecting Hardcoded Credentials with eBPF in Kubernetes</a> <sub>— Dec 28, 2026</sub></li>
 <li><a href="https://siberfx.com/article/ai/mastering-groqs-llama-31-a-deep-dive-into-context-window-optimization-and-streaming-strategies">Mastering Groq&#39;s Llama-3.1: A Deep Dive into Context Window Optimization and Streaming Strategies</a> <sub>— Dec 27, 2026</sub></li>
-<li><a href="https://siberfx.com/article/react/stabilizing-react-state-with-usesyncexternalstore-a-deep-dive-into-subscription-based-data-flow">Stabilizing React State with useSyncExternalStore: A Deep Dive into Subscription-Based Data Flow</a> <sub>— Dec 27, 2026</sub></li>
-<li><a href="https://siberfx.com/article/secops/kernel-level-secrets-detecting-hardcoded-credentials-with-ebpf-in-kubernetes-2">Kernel-Level Secrets: Detecting Hardcoded Credentials with eBPF in Kubernetes</a> <sub>— Dec 27, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
