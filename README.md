@@ -42,11 +42,11 @@
 **Latest Articles:**
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/ai/mastering-groqs-llama-31-a-deep-dive-into-context-window-optimization-and-streaming-strategies">Mastering Groq&#39;s Llama-3.1: A Deep Dive into Context Window Optimization and Streaming Strategies</a> <sub>— Dec 27, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/linux/mastering-systemd-analyze-diagnosing-boot-failures-and-service-dependencies">Mastering systemd-analyze: Diagnosing Boot Failures and Service Dependencies</a> <sub>— Dec 29, 2026</sub></li>
+<li><a href="https://siberfx.com/article/secops/kernel-level-secrets-detecting-hardcoded-credentials-with-ebpf-in-kubernetes-3">Kernel-Level Secrets: Detecting Hardcoded Credentials with eBPF in Kubernetes</a> <sub>— Dec 28, 2026</sub></li>
+<li><a href="https://siberfx.com/article/ai/mastering-groqs-llama-31-a-deep-dive-into-context-window-optimization-and-streaming-strategies">Mastering Groq&#39;s Llama-3.1: A Deep Dive into Context Window Optimization and Streaming Strategies</a> <sub>— Dec 27, 2026</sub></li>
 <li><a href="https://siberfx.com/article/react/stabilizing-react-state-with-usesyncexternalstore-a-deep-dive-into-subscription-based-data-flow">Stabilizing React State with useSyncExternalStore: A Deep Dive into Subscription-Based Data Flow</a> <sub>— Dec 27, 2026</sub></li>
 <li><a href="https://siberfx.com/article/secops/kernel-level-secrets-detecting-hardcoded-credentials-with-ebpf-in-kubernetes-2">Kernel-Level Secrets: Detecting Hardcoded Credentials with eBPF in Kubernetes</a> <sub>— Dec 27, 2026</sub></li>
-<li><a href="https://siberfx.com/article/php/php-85s-match-expression-building-robust-state-machines-with-pattern-matching">PHP 8.5&#39;s Match Expression: Building Robust State Machines with Pattern Matching</a> <sub>— Dec 26, 2026</sub></li>
-<li><a href="https://siberfx.com/article/linux/hardening-linux-servers-a-practical-guide-to-selinux-contexts-and-filesystem-permissions">Hardening Linux Servers: A Practical Guide to SELinux Contexts and Filesystem Permissions</a> <sub>— Dec 25, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
