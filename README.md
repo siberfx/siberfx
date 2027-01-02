@@ -42,11 +42,11 @@
 **Latest Articles:**
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/kubernetes/mastering-kubernetes-lifecycle-hooks-implementing-graceful-shutdowns-in-nodejs-microservices">Mastering Kubernetes Lifecycle Hooks: Implementing Graceful Shutdowns in Node.js Microservices</a> <sub>— Jan 1, 2027</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://siberfx.com/article/php/deep-dive-into-php-85-property-hooks-refactoring-logic-out-of-setters">Deep Dive into PHP 8.5 Property Hooks: Refactoring Logic Out of Setters</a> <sub>— Jan 2, 2027</sub></li>
+<li><a href="https://siberfx.com/article/kubernetes/mastering-kubernetes-lifecycle-hooks-implementing-graceful-shutdowns-in-nodejs-microservices">Mastering Kubernetes Lifecycle Hooks: Implementing Graceful Shutdowns in Node.js Microservices</a> <sub>— Jan 1, 2027</sub></li>
 <li><a href="https://siberfx.com/article/secops/realtime-threat-hunting-in-kubernetes-with-opentelemetry">Real‑Time Threat Hunting in Kubernetes with OpenTelemetry</a> <sub>— Jan 1, 2027</sub></li>
 <li><a href="https://siberfx.com/article/react/preventing-memory-leaks-in-react-a-deep-dive-into-useeffect-cleanup-and-resource-management">Preventing Memory Leaks in React: A Deep Dive into useEffect Cleanup and Resource Management</a> <sub>— Dec 30, 2026</sub></li>
 <li><a href="https://siberfx.com/article/ai-tricks/beyond-the-prompt-building-a-context-aware-bash-wrapper-for-cursor-ai">Beyond the Prompt: Building a Context-Aware Bash Wrapper for Cursor AI</a> <sub>— Dec 29, 2026</sub></li>
-<li><a href="https://siberfx.com/article/ai-tricks/mastering-cursor-ai-automating-bash-scripts-with-context-aware-code-generation">Mastering Cursor AI: Automating Bash Scripts with Context-Aware Code Generation</a> <sub>— Dec 29, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
